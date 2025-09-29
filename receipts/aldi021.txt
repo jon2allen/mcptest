@@ -1,0 +1,34 @@
+**ALDI**
+Store #115
+1201 US-70
+Garner, NC 27529
+https://help.aldi.us
+
+654987 Cereal Bars 8ct       2.79 FB
+852741 Coffee Pods 12ct      4.19 GC
+159753 Salmon Fillet 1lb     9.99 FB
+987321 Red Onions            2.88 FB
+(G) 1.94lb (T) 0.01lb
+(N) 1.93 lb x 1.49/lb
+
+SUBTOTAL                    19.85
+C:Taxable @6.000%            0.25
+B:Taxable @1.000%            0.16
+AMOUNT DUE                  20.26
+
+TOTAL                       20.26
+4 ITEMS
+Debit Card           $ 20.26
+
+*6913 L388/008/805 07/07/25 04:52PM
+
+Debit Card           20.26
+***************1717 OTHER
+07/07/25 16:52 Ref/Seq # 712238
+Trace # 464302
+Auth # 70176P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

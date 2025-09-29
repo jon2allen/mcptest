@@ -1,0 +1,36 @@
+**ALDI**
+Store #045
+10100 Green Level Church Rd
+Cary, NC 27519
+https://help.aldi.us
+
+901234 Gran Sugar 4lb        3.76 FB
+159753 Salmon Fillet 1lb     9.99 FB
+456123 Chicken Breast        9.82 FB
+(G) 2.47lb (T) 0.01lb
+(N) 2.46 lb x 3.99/lb
+357159 Canned Tuna 4pk       3.49 FB
+654987 Cereal Bars 8ct       2.79 FB
+159753 Salmon Fillet 1lb     9.99 FB
+356502 Blackberries          2.39 FB
+
+SUBTOTAL                    42.23
+B:Taxable @1.000%            0.42
+AMOUNT DUE                  42.65
+
+TOTAL                       42.65
+7 ITEMS
+Visa                 $ 42.65
+
+*9748 L388/008/805 07/24/25 11:55AM
+
+Visa                 42.65
+***************9943 OTHER
+07/24/25 11:55 Ref/Seq # 273292
+Trace # 702938
+Auth # 38407P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

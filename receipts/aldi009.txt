@@ -1,0 +1,49 @@
+**ALDI**
+Store #045
+10100 Green Level Church Rd
+Cary, NC 27519
+https://help.aldi.us
+
+778899 Gala Apples           0.67 FB
+(G) 0.53lb (T) 0.01lb
+(N) 0.52 lb x 1.29/lb
+654321 Org Spring Mix 5oz    3.29 FB
+789456 Pork Chops           13.08 FB
+(G) 3.06lb (T) 0.01lb
+(N) 3.05 lb x 4.29/lb
+345678 AP Flour 5lb          2.42 FB
+567890 Corn Flakes Cereal    2.99 FB
+445566 Dish Soap             2.49 GC
+654987 Cereal Bars 8ct       2.79 FB
+357159 Canned Tuna 4pk       3.49 FB
+147258 Olive Oil EVOO        5.79 FB
+159753 Salmon Fillet 1lb     9.99 FB
+789123 Sweet Potatoes        1.75 FB
+(G) 1.78lb (T) 0.01lb
+(N) 1.77 lb x 0.99/lb
+123789 Frozen Pizza          4.99 FB
+357159 Canned Tuna 4pk       3.49 FB
+159753 Salmon Fillet 1lb     9.99 FB
+356502 Blackberries          2.39 FB
+
+SUBTOTAL                    69.61
+C:Taxable @6.000%            0.15
+B:Taxable @1.000%            0.67
+AMOUNT DUE                  70.43
+
+TOTAL                       70.43
+15 ITEMS
+Visa                 $ 70.43
+
+*7547 L388/008/805 01/07/25 09:02PM
+
+Visa                 70.43
+***************7484 OTHER
+01/07/25 21:02 Ref/Seq # 874798
+Trace # 904686
+Auth # 31937P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

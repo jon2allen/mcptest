@@ -1,0 +1,35 @@
+**ALDI**
+Store #101
+2900 Sunrise Valley Place
+Raleigh, NC 27610
+https://help.aldi.us
+
+987321 Red Onions            1.52 FB
+(G) 1.03lb (T) 0.01lb
+(N) 1.02 lb x 1.49/lb
+345678 AP Flour 5lb          2.42 FB
+987321 Red Onions            3.99 FB
+(G) 2.69lb (T) 0.01lb
+(N) 2.68 lb x 1.49/lb
+901234 Gran Sugar 4lb        3.76 FB
+778899 Gala Apples           3.92 FB
+(G) 3.05lb (T) 0.01lb
+(N) 3.04 lb x 1.29/lb
+778899 Gala Apples           1.35 FB
+(G) 1.06lb (T) 0.01lb
+(N) 1.05 lb x 1.29/lb
+889900 Avocado               0.89 FB
+332211 Winking Owl Wine      3.45 GC
+356502 Blackberries          2.39 FB
+
+SUBTOTAL                    23.69
+C:Taxable @6.000%            0.21
+B:Taxable @1.000%            0.20
+AMOUNT DUE                  24.10
+
+TOTAL                       24.10
+9 ITEMS
+Cash                 $ 24.10
+
+*6256 L388/008/805 02/02/25 10:25AM
+

@@ -1,0 +1,25 @@
+**ALDI**
+Store #101
+2900 Sunrise Valley Place
+Raleigh, NC 27610
+https://help.aldi.us
+
+776655 Ground Beef 85/15     7.86 FB
+(G) 1.65lb (T) 0.01lb
+(N) 1.64 lb x 4.79/lb
+776655 Ground Beef 85/15    15.42 FB
+(G) 3.23lb (T) 0.01lb
+(N) 3.22 lb x 4.79/lb
+987654 Cheddar Block 8oz     2.19 FB
+123789 Frozen Pizza          4.99 FB
+
+SUBTOTAL                    30.46
+B:Taxable @1.000%            0.30
+AMOUNT DUE                  30.76
+
+TOTAL                       30.76
+4 ITEMS
+Cash                 $ 30.76
+
+*0844 L388/008/805 05/20/25 05:51PM
+

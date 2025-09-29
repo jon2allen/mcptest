@@ -1,0 +1,23 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+778899 Gala Apples           4.00 FB
+(G) 3.11lb (T) 0.01lb
+(N) 3.10 lb x 1.29/lb
+332211 Winking Owl Wine      3.45 GC
+123789 Frozen Pizza          4.99 FB
+
+SUBTOTAL                    12.44
+C:Taxable @6.000%            0.21
+B:Taxable @1.000%            0.09
+AMOUNT DUE                  12.74
+
+TOTAL                       12.74
+3 ITEMS
+Cash                 $ 12.74
+
+*1152 L388/008/805 05/23/25 05:43PM
+

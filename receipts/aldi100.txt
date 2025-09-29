@@ -1,0 +1,34 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+963852 Spaghetti 16oz        1.25 FB
+456789 Cream Cheese 8oz      1.99 FB
+789012 Eggs Large Dozen      3.08 FB
+963741 Toilet Paper 12rl     7.49 GC
+445566 Dish Soap             2.49 GC
+789456 Pork Chops           13.00 FB
+(G) 3.04lb (T) 0.01lb
+(N) 3.03 lb x 4.29/lb
+530807 2 Roll Paper Towel    1.85 GC
+123987 Plain Bagels 6ct      2.49 FB
+345678 AP Flour 5lb          2.42 FB
+412888 Milk Whole 1gal       3.45 FB
+332211 Winking Owl Wine      3.45 GC
+852963 Pasta Sauce           1.89 FB
+998877 Yogurt Greek Plain    3.89 FB
+332211 Winking Owl Wine      3.45 GC
+
+SUBTOTAL                    52.19
+C:Taxable @6.000%            1.12
+B:Taxable @1.000%            0.33
+AMOUNT DUE                  53.64
+
+TOTAL                       53.64
+14 ITEMS
+Cash                 $ 53.64
+
+*4536 L388/008/805 02/28/25 08:46AM
+

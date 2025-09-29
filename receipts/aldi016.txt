@@ -1,0 +1,33 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+789012 Eggs Large Dozen      3.08 FB
+123789 Frozen Pizza          4.99 FB
+963852 Spaghetti 16oz        1.25 FB
+445566 Dish Soap             2.49 GC
+889900 Avocado               0.89 FB
+
+SUBTOTAL                    12.70
+C:Taxable @6.000%            0.15
+B:Taxable @1.000%            0.10
+AMOUNT DUE                  12.95
+
+TOTAL                       12.95
+5 ITEMS
+Debit Card           $ 12.95
+
+*3086 L388/008/805 05/06/25 05:17PM
+
+Debit Card           12.95
+***************1283 OTHER
+05/06/25 17:17 Ref/Seq # 499840
+Trace # 530989
+Auth # 94371P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

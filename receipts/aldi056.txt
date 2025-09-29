@@ -1,0 +1,50 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+332211 Winking Owl Wine      3.45 GC
+963741 Toilet Paper 12rl     7.49 GC
+998877 Yogurt Greek Plain    3.89 FB
+778899 Gala Apples           2.88 FB
+(G) 2.24lb (T) 0.01lb
+(N) 2.23 lb x 1.29/lb
+456123 Chicken Breast       12.49 FB
+(G) 3.14lb (T) 0.01lb
+(N) 3.13 lb x 3.99/lb
+456123 Chicken Breast        3.43 FB
+(G) 0.87lb (T) 0.01lb
+(N) 0.86 lb x 3.99/lb
+567890 Corn Flakes Cereal    2.99 FB
+654321 Org Spring Mix 5oz    3.29 FB
+345678 AP Flour 5lb          2.42 FB
+258369 Tortilla Chips        2.15 FB
+456123 Chicken Breast        4.07 FB
+(G) 1.03lb (T) 0.01lb
+(N) 1.02 lb x 3.99/lb
+963741 Toilet Paper 12rl     7.49 GC
+224466 Almond Milk           2.75 FB
+357159 Canned Tuna 4pk       3.49 FB
+
+SUBTOTAL                    62.28
+C:Taxable @6.000%            1.11
+B:Taxable @1.000%            0.44
+AMOUNT DUE                  63.83
+
+TOTAL                       63.83
+14 ITEMS
+Visa                 $ 63.83
+
+*3414 L388/008/805 07/16/25 04:49PM
+
+Visa                 63.83
+***************6163 OTHER
+07/16/25 16:49 Ref/Seq # 479186
+Trace # 388418
+Auth # 48584P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

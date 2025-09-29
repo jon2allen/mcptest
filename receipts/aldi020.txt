@@ -1,0 +1,48 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+987654 Cheddar Block 8oz     2.19 FB
+159753 Salmon Fillet 1lb     9.99 FB
+412888 Milk Whole 1gal       3.45 FB
+889900 Avocado               0.89 FB
+776655 Ground Beef 85/15     8.91 FB
+(G) 1.87lb (T) 0.01lb
+(N) 1.86 lb x 4.79/lb
+789456 Pork Chops           12.74 FB
+(G) 2.98lb (T) 0.01lb
+(N) 2.97 lb x 4.29/lb
+741852 Vanilla Ice Cream     2.95 FB
+530807 2 Roll Paper Towel    1.85 GC
+123789 Frozen Pizza          4.99 FB
+778899 Gala Apples           2.73 FB
+(G) 2.13lb (T) 0.01lb
+(N) 2.12 lb x 1.29/lb
+112233 Laundry Detergent     8.99 GC
+963741 Toilet Paper 12rl     7.49 GC
+113355 Sourdough Loaf        3.99 FB
+357159 Canned Tuna 4pk       3.49 FB
+
+SUBTOTAL                    74.65
+C:Taxable @6.000%            1.10
+B:Taxable @1.000%            0.56
+AMOUNT DUE                  76.31
+
+TOTAL                       76.31
+14 ITEMS
+Mastercard           $ 76.31
+
+*3217 L388/008/805 03/18/25 04:19PM
+
+Mastercard           76.31
+***************5993 OTHER
+03/18/25 16:19 Ref/Seq # 950548
+Trace # 570281
+Auth # 45095P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

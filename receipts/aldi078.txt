@@ -1,0 +1,38 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+113355 Sourdough Loaf        3.99 FB
+456123 Chicken Breast        2.31 FB
+(G) 0.59lb (T) 0.01lb
+(N) 0.58 lb x 3.99/lb
+258369 Tortilla Chips        2.15 FB
+345678 AP Flour 5lb          2.42 FB
+654321 Org Spring Mix 5oz    3.29 FB
+262747 Bananas LRW           0.89 FB
+(G) 1.69lb (T) 0.01lb
+(N) 1.68 lb x 0.53/lb
+345678 AP Flour 5lb          2.42 FB
+
+SUBTOTAL                    17.47
+B:Taxable @1.000%            0.17
+AMOUNT DUE                  17.64
+
+TOTAL                       17.64
+7 ITEMS
+Debit Card           $ 17.64
+
+*8292 L388/008/805 01/31/25 03:38PM
+
+Debit Card           17.64
+***************2192 OTHER
+01/31/25 15:38 Ref/Seq # 218832
+Trace # 358591
+Auth # 18091P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

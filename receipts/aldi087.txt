@@ -1,0 +1,34 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+356502 Blackberries          2.39 FB
+258369 Tortilla Chips        2.15 FB
+412888 Milk Whole 1gal       3.45 FB
+901234 Gran Sugar 4lb        3.76 FB
+159753 Salmon Fillet 1lb     9.99 FB
+963741 Toilet Paper 12rl     7.49 GC
+789012 Eggs Large Dozen      3.08 FB
+901234 Gran Sugar 4lb        3.76 FB
+987654 Cheddar Block 8oz     2.19 FB
+778899 Gala Apples           4.39 FB
+(G) 3.41lb (T) 0.01lb
+(N) 3.40 lb x 1.29/lb
+456123 Chicken Breast        6.06 FB
+(G) 1.53lb (T) 0.01lb
+(N) 1.52 lb x 3.99/lb
+789012 Eggs Large Dozen      3.08 FB
+
+SUBTOTAL                    51.79
+C:Taxable @6.000%            0.45
+B:Taxable @1.000%            0.44
+AMOUNT DUE                  52.68
+
+TOTAL                       52.68
+12 ITEMS
+Cash                 $ 52.68
+
+*3922 L388/008/805 05/24/25 02:41PM
+

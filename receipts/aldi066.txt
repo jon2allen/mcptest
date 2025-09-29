@@ -1,0 +1,31 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+852741 Coffee Pods 12ct      4.19 GC
+357159 Canned Tuna 4pk       3.49 FB
+356502 Blackberries          2.39 FB
+
+SUBTOTAL                    10.07
+C:Taxable @6.000%            0.25
+B:Taxable @1.000%            0.06
+AMOUNT DUE                  10.38
+
+TOTAL                       10.38
+3 ITEMS
+Visa                 $ 10.38
+
+*2477 L388/008/805 04/12/25 07:34PM
+
+Visa                 10.38
+***************8838 OTHER
+04/12/25 19:34 Ref/Seq # 821288
+Trace # 615975
+Auth # 79793P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

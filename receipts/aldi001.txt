@@ -1,0 +1,37 @@
+**ALDI**
+Store #045
+10100 Green Level Church Rd
+Cary, NC 27519
+https://help.aldi.us
+
+530807 2 Roll Paper Towel    1.85 GC
+987654 Cheddar Block 8oz     2.19 FB
+567890 Corn Flakes Cereal    2.99 FB
+412888 Milk Whole 1gal       3.45 FB
+963741 Toilet Paper 12rl     7.49 GC
+412888 Milk Whole 1gal       3.45 FB
+345678 AP Flour 5lb          2.42 FB
+113355 Sourdough Loaf        3.99 FB
+332211 Winking Owl Wine      3.45 GC
+
+SUBTOTAL                    31.28
+C:Taxable @6.000%            0.77
+B:Taxable @1.000%            0.18
+AMOUNT DUE                  32.23
+
+TOTAL                       32.23
+9 ITEMS
+Debit Card           $ 32.23
+
+*1557 L388/008/805 04/16/25 03:18PM
+
+Debit Card           32.23
+***************2822 OTHER
+04/16/25 15:18 Ref/Seq # 699380
+Trace # 572816
+Auth # 65720P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

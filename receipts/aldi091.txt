@@ -1,0 +1,37 @@
+**ALDI**
+Store #115
+1201 US-70
+Garner, NC 27529
+https://help.aldi.us
+
+456789 Cream Cheese 8oz      1.99 FB
+412888 Milk Whole 1gal       3.45 FB
+369147 Salsa Mild            2.29 FB
+567890 Corn Flakes Cereal    2.99 FB
+567890 Corn Flakes Cereal    2.99 FB
+445566 Dish Soap             2.49 GC
+654321 Org Spring Mix 5oz    3.29 FB
+357159 Canned Tuna 4pk       3.49 FB
+345678 AP Flour 5lb          2.42 FB
+
+SUBTOTAL                    25.40
+C:Taxable @6.000%            0.15
+B:Taxable @1.000%            0.23
+AMOUNT DUE                  25.78
+
+TOTAL                       25.78
+9 ITEMS
+AMEX                 $ 25.78
+
+*1751 L388/008/805 02/14/25 05:47PM
+
+AMEX                 25.78
+***************5498 OTHER
+02/14/25 17:47 Ref/Seq # 131687
+Trace # 974582
+Auth # 20165P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

@@ -1,0 +1,42 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+123987 Plain Bagels 6ct      2.49 FB
+123789 Frozen Pizza          4.99 FB
+998877 Yogurt Greek Plain    3.89 FB
+963741 Toilet Paper 12rl     7.49 GC
+789012 Eggs Large Dozen      3.08 FB
+987321 Red Onions            0.83 FB
+(G) 0.57lb (T) 0.01lb
+(N) 0.56 lb x 1.49/lb
+445566 Dish Soap             2.49 GC
+789123 Sweet Potatoes        2.70 FB
+(G) 2.74lb (T) 0.01lb
+(N) 2.73 lb x 0.99/lb
+852741 Coffee Pods 12ct      4.19 GC
+987654 Cheddar Block 8oz     2.19 FB
+
+SUBTOTAL                    34.34
+C:Taxable @6.000%            0.85
+B:Taxable @1.000%            0.20
+AMOUNT DUE                  35.39
+
+TOTAL                       35.39
+10 ITEMS
+AMEX                 $ 35.39
+
+*4679 L388/008/805 03/19/25 09:53AM
+
+AMEX                 35.39
+***************3763 OTHER
+03/19/25 09:53 Ref/Seq # 985333
+Trace # 847523
+Auth # 68910P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

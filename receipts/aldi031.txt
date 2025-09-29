@@ -1,0 +1,35 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+113355 Sourdough Loaf        3.99 FB
+159753 Salmon Fillet 1lb     9.99 FB
+654987 Cereal Bars 8ct       2.79 FB
+852963 Pasta Sauce           1.89 FB
+345678 AP Flour 5lb          2.42 FB
+456789 Cream Cheese 8oz      1.99 FB
+987321 Red Onions            3.84 FB
+(G) 2.59lb (T) 0.01lb
+(N) 2.58 lb x 1.49/lb
+776655 Ground Beef 85/15     7.81 FB
+(G) 1.64lb (T) 0.01lb
+(N) 1.63 lb x 4.79/lb
+852741 Coffee Pods 12ct      4.19 GC
+789012 Eggs Large Dozen      3.08 FB
+852963 Pasta Sauce           1.89 FB
+369147 Salsa Mild            2.29 FB
+998877 Yogurt Greek Plain    3.89 FB
+
+SUBTOTAL                    50.06
+C:Taxable @6.000%            0.25
+B:Taxable @1.000%            0.46
+AMOUNT DUE                  50.77
+
+TOTAL                       50.77
+13 ITEMS
+Cash                 $ 50.77
+
+*9228 L388/008/805 06/11/25 08:37AM
+

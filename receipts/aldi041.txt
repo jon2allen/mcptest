@@ -1,0 +1,35 @@
+**ALDI**
+Store #115
+1201 US-70
+Garner, NC 27529
+https://help.aldi.us
+
+224466 Almond Milk           2.75 FB
+123987 Plain Bagels 6ct      2.49 FB
+776655 Ground Beef 85/15    13.80 FB
+(G) 2.89lb (T) 0.01lb
+(N) 2.88 lb x 4.79/lb
+112233 Laundry Detergent     8.99 GC
+654321 Org Spring Mix 5oz    3.29 FB
+
+SUBTOTAL                    31.32
+C:Taxable @6.000%            0.54
+B:Taxable @1.000%            0.22
+AMOUNT DUE                  32.08
+
+TOTAL                       32.08
+5 ITEMS
+Visa                 $ 32.08
+
+*6817 L388/008/805 01/26/25 09:18PM
+
+Visa                 32.08
+***************3163 OTHER
+01/26/25 21:18 Ref/Seq # 765633
+Trace # 520858
+Auth # 49537P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

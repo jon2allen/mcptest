@@ -1,0 +1,34 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+112233 Laundry Detergent     8.99 GC
+654321 Org Spring Mix 5oz    3.29 FB
+445566 Dish Soap             2.49 GC
+654987 Cereal Bars 8ct       2.79 FB
+530807 2 Roll Paper Towel    1.85 GC
+412888 Milk Whole 1gal       3.45 FB
+
+SUBTOTAL                    22.86
+C:Taxable @6.000%            0.80
+B:Taxable @1.000%            0.10
+AMOUNT DUE                  23.76
+
+TOTAL                       23.76
+6 ITEMS
+Debit Card           $ 23.76
+
+*4923 L388/008/805 01/06/25 11:42AM
+
+Debit Card           23.76
+***************5168 OTHER
+01/06/25 11:42 Ref/Seq # 505233
+Trace # 934486
+Auth # 86582P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

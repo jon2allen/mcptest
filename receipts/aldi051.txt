@@ -1,0 +1,34 @@
+**ALDI**
+Store #115
+1201 US-70
+Garner, NC 27529
+https://help.aldi.us
+
+258369 Tortilla Chips        2.15 FB
+123789 Frozen Pizza          4.99 FB
+963741 Toilet Paper 12rl     7.49 GC
+345678 AP Flour 5lb          2.42 FB
+456789 Cream Cheese 8oz      1.99 FB
+889900 Avocado               0.89 FB
+
+SUBTOTAL                    19.93
+C:Taxable @6.000%            0.45
+B:Taxable @1.000%            0.12
+AMOUNT DUE                  20.50
+
+TOTAL                       20.50
+6 ITEMS
+AMEX                 $ 20.50
+
+*3240 L388/008/805 02/05/25 04:28PM
+
+AMEX                 20.50
+***************5759 OTHER
+02/05/25 16:28 Ref/Seq # 258842
+Trace # 290072
+Auth # 54103P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

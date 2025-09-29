@@ -1,0 +1,46 @@
+**ALDI**
+Store #045
+10100 Green Level Church Rd
+Cary, NC 27519
+https://help.aldi.us
+
+567890 Corn Flakes Cereal    2.99 FB
+789456 Pork Chops            7.34 FB
+(G) 1.72lb (T) 0.01lb
+(N) 1.71 lb x 4.29/lb
+789456 Pork Chops           15.92 FB
+(G) 3.72lb (T) 0.01lb
+(N) 3.71 lb x 4.29/lb
+852963 Pasta Sauce           1.89 FB
+258369 Tortilla Chips        2.15 FB
+987654 Cheddar Block 8oz     2.19 FB
+852963 Pasta Sauce           1.89 FB
+963852 Spaghetti 16oz        1.25 FB
+901234 Gran Sugar 4lb        3.76 FB
+159753 Salmon Fillet 1lb     9.99 FB
+987654 Cheddar Block 8oz     2.19 FB
+530807 2 Roll Paper Towel    1.85 GC
+224466 Almond Milk           2.75 FB
+456789 Cream Cheese 8oz      1.99 FB
+
+SUBTOTAL                    58.15
+C:Taxable @6.000%            0.11
+B:Taxable @1.000%            0.56
+AMOUNT DUE                  58.82
+
+TOTAL                       58.82
+14 ITEMS
+Debit Card           $ 58.82
+
+*1627 L388/008/805 04/02/25 03:02PM
+
+Debit Card           58.82
+***************9392 OTHER
+04/02/25 15:02 Ref/Seq # 265289
+Trace # 894713
+Auth # 71899P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

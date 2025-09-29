@@ -1,0 +1,45 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+332211 Winking Owl Wine      3.45 GC
+654321 Org Spring Mix 5oz    3.29 FB
+445566 Dish Soap             2.49 GC
+852963 Pasta Sauce           1.89 FB
+852963 Pasta Sauce           1.89 FB
+567890 Corn Flakes Cereal    2.99 FB
+778899 Gala Apples           3.95 FB
+(G) 3.07lb (T) 0.01lb
+(N) 3.06 lb x 1.29/lb
+456789 Cream Cheese 8oz      1.99 FB
+654987 Cereal Bars 8ct       2.79 FB
+332211 Winking Owl Wine      3.45 GC
+356502 Blackberries          2.39 FB
+530807 2 Roll Paper Towel    1.85 GC
+776655 Ground Beef 85/15     5.99 FB
+(G) 1.26lb (T) 0.01lb
+(N) 1.25 lb x 4.79/lb
+
+SUBTOTAL                    38.41
+C:Taxable @6.000%            0.67
+B:Taxable @1.000%            0.27
+AMOUNT DUE                  39.35
+
+TOTAL                       39.35
+13 ITEMS
+Mastercard           $ 39.35
+
+*9435 L388/008/805 05/18/25 10:27AM
+
+Mastercard           39.35
+***************1273 OTHER
+05/18/25 10:27 Ref/Seq # 429721
+Trace # 453756
+Auth # 76692P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

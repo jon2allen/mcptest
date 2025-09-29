@@ -1,0 +1,30 @@
+**ALDI**
+Store #101
+2900 Sunrise Valley Place
+Raleigh, NC 27610
+https://help.aldi.us
+
+901234 Gran Sugar 4lb        3.76 FB
+789456 Pork Chops            4.29 FB
+(G) 1.01lb (T) 0.01lb
+(N) 1.00 lb x 4.29/lb
+852741 Coffee Pods 12ct      4.19 GC
+901234 Gran Sugar 4lb        3.76 FB
+987321 Red Onions            5.63 FB
+(G) 3.79lb (T) 0.01lb
+(N) 3.78 lb x 1.49/lb
+776655 Ground Beef 85/15     8.48 FB
+(G) 1.78lb (T) 0.01lb
+(N) 1.77 lb x 4.79/lb
+
+SUBTOTAL                    30.11
+C:Taxable @6.000%            0.25
+B:Taxable @1.000%            0.26
+AMOUNT DUE                  30.62
+
+TOTAL                       30.62
+6 ITEMS
+Cash                 $ 30.62
+
+*0432 L388/008/805 02/08/25 05:59PM
+

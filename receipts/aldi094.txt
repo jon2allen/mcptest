@@ -1,0 +1,46 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+741852 Vanilla Ice Cream     2.95 FB
+789123 Sweet Potatoes        3.14 FB
+(G) 3.18lb (T) 0.01lb
+(N) 3.17 lb x 0.99/lb
+112233 Laundry Detergent     8.99 GC
+224466 Almond Milk           2.75 FB
+963741 Toilet Paper 12rl     7.49 GC
+889900 Avocado               0.89 FB
+963852 Spaghetti 16oz        1.25 FB
+852741 Coffee Pods 12ct      4.19 GC
+113355 Sourdough Loaf        3.99 FB
+147258 Olive Oil EVOO        5.79 FB
+778899 Gala Apples           2.35 FB
+(G) 1.83lb (T) 0.01lb
+(N) 1.82 lb x 1.29/lb
+123789 Frozen Pizza          4.99 FB
+789012 Eggs Large Dozen      3.08 FB
+123987 Plain Bagels 6ct      2.49 FB
+
+SUBTOTAL                    54.34
+C:Taxable @6.000%            1.24
+B:Taxable @1.000%            0.34
+AMOUNT DUE                  55.92
+
+TOTAL                       55.92
+14 ITEMS
+AMEX                 $ 55.92
+
+*3418 L388/008/805 06/18/25 08:59AM
+
+AMEX                 55.92
+***************3403 OTHER
+06/18/25 08:59 Ref/Seq # 882848
+Trace # 203738
+Auth # 14339P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

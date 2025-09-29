@@ -1,0 +1,45 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+445566 Dish Soap             2.49 GC
+113355 Sourdough Loaf        3.99 FB
+112233 Laundry Detergent     8.99 GC
+998877 Yogurt Greek Plain    3.89 FB
+456123 Chicken Breast        6.10 FB
+(G) 1.54lb (T) 0.01lb
+(N) 1.53 lb x 3.99/lb
+998877 Yogurt Greek Plain    3.89 FB
+776655 Ground Beef 85/15    12.60 FB
+(G) 2.64lb (T) 0.01lb
+(N) 2.63 lb x 4.79/lb
+963852 Spaghetti 16oz        1.25 FB
+123789 Frozen Pizza          4.99 FB
+356502 Blackberries          2.39 FB
+654987 Cereal Bars 8ct       2.79 FB
+113355 Sourdough Loaf        3.99 FB
+852963 Pasta Sauce           1.89 FB
+
+SUBTOTAL                    59.25
+C:Taxable @6.000%            0.69
+B:Taxable @1.000%            0.48
+AMOUNT DUE                  60.42
+
+TOTAL                       60.42
+13 ITEMS
+Visa                 $ 60.42
+
+*1024 L388/008/805 06/12/25 10:41AM
+
+Visa                 60.42
+***************8789 OTHER
+06/12/25 10:41 Ref/Seq # 175278
+Trace # 225241
+Auth # 51827P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

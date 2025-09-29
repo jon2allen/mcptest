@@ -1,0 +1,30 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+369147 Salsa Mild            2.29 FB
+357159 Canned Tuna 4pk       3.49 FB
+963741 Toilet Paper 12rl     7.49 GC
+332211 Winking Owl Wine      3.45 GC
+332211 Winking Owl Wine      3.45 GC
+778899 Gala Apples           4.95 FB
+(G) 3.85lb (T) 0.01lb
+(N) 3.84 lb x 1.29/lb
+123789 Frozen Pizza          4.99 FB
+123987 Plain Bagels 6ct      2.49 FB
+123987 Plain Bagels 6ct      2.49 FB
+345678 AP Flour 5lb          2.42 FB
+
+SUBTOTAL                    37.51
+C:Taxable @6.000%            0.86
+B:Taxable @1.000%            0.23
+AMOUNT DUE                  38.60
+
+TOTAL                       38.60
+10 ITEMS
+Cash                 $ 38.60
+
+*0489 L388/008/805 04/10/25 05:13PM
+

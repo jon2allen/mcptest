@@ -1,0 +1,32 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+147258 Olive Oil EVOO        5.79 FB
+901234 Gran Sugar 4lb        3.76 FB
+963741 Toilet Paper 12rl     7.49 GC
+258369 Tortilla Chips        2.15 FB
+789123 Sweet Potatoes        2.66 FB
+(G) 2.70lb (T) 0.01lb
+(N) 2.69 lb x 0.99/lb
+345678 AP Flour 5lb          2.42 FB
+262747 Bananas LRW           0.69 FB
+(G) 1.31lb (T) 0.01lb
+(N) 1.30 lb x 0.53/lb
+258369 Tortilla Chips        2.15 FB
+963852 Spaghetti 16oz        1.25 FB
+654321 Org Spring Mix 5oz    3.29 FB
+
+SUBTOTAL                    31.65
+C:Taxable @6.000%            0.45
+B:Taxable @1.000%            0.24
+AMOUNT DUE                  32.34
+
+TOTAL                       32.34
+10 ITEMS
+Cash                 $ 32.34
+
+*5472 L388/008/805 05/17/25 02:55PM
+

@@ -1,0 +1,24 @@
+**ALDI**
+Store #101
+2900 Sunrise Valley Place
+Raleigh, NC 27610
+https://help.aldi.us
+
+357159 Canned Tuna 4pk       3.49 FB
+889900 Avocado               0.89 FB
+113355 Sourdough Loaf        3.99 FB
+332211 Winking Owl Wine      3.45 GC
+963741 Toilet Paper 12rl     7.49 GC
+332211 Winking Owl Wine      3.45 GC
+
+SUBTOTAL                    22.76
+C:Taxable @6.000%            0.86
+B:Taxable @1.000%            0.08
+AMOUNT DUE                  23.70
+
+TOTAL                       23.70
+6 ITEMS
+Cash                 $ 23.70
+
+*3910 L388/008/805 01/20/25 01:27PM
+

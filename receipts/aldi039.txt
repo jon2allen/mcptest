@@ -1,0 +1,28 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+262747 Bananas LRW           1.61 FB
+(G) 3.04lb (T) 0.01lb
+(N) 3.03 lb x 0.53/lb
+741852 Vanilla Ice Cream     2.95 FB
+258369 Tortilla Chips        2.15 FB
+112233 Laundry Detergent     8.99 GC
+412888 Milk Whole 1gal       3.45 FB
+789012 Eggs Large Dozen      3.08 FB
+112233 Laundry Detergent     8.99 GC
+654987 Cereal Bars 8ct       2.79 FB
+
+SUBTOTAL                    34.01
+C:Taxable @6.000%            1.08
+B:Taxable @1.000%            0.16
+AMOUNT DUE                  35.25
+
+TOTAL                       35.25
+8 ITEMS
+Cash                 $ 35.25
+
+*8250 L388/008/805 03/16/25 08:44PM
+

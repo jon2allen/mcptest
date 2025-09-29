@@ -1,0 +1,41 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+789456 Pork Chops           10.17 FB
+(G) 2.38lb (T) 0.01lb
+(N) 2.37 lb x 4.29/lb
+412888 Milk Whole 1gal       3.45 FB
+987654 Cheddar Block 8oz     2.19 FB
+789012 Eggs Large Dozen      3.08 FB
+456123 Chicken Breast        7.26 FB
+(G) 1.83lb (T) 0.01lb
+(N) 1.82 lb x 3.99/lb
+963852 Spaghetti 16oz        1.25 FB
+530807 2 Roll Paper Towel    1.85 GC
+789123 Sweet Potatoes        3.31 FB
+(G) 3.35lb (T) 0.01lb
+(N) 3.34 lb x 0.99/lb
+741852 Vanilla Ice Cream     2.95 FB
+147258 Olive Oil EVOO        5.79 FB
+530807 2 Roll Paper Towel    1.85 GC
+987321 Red Onions            1.28 FB
+(G) 0.87lb (T) 0.01lb
+(N) 0.86 lb x 1.49/lb
+123789 Frozen Pizza          4.99 FB
+741852 Vanilla Ice Cream     2.95 FB
+963852 Spaghetti 16oz        1.25 FB
+
+SUBTOTAL                    53.62
+C:Taxable @6.000%            0.22
+B:Taxable @1.000%            0.50
+AMOUNT DUE                  54.34
+
+TOTAL                       54.34
+15 ITEMS
+Cash                 $ 54.34
+
+*1788 L388/008/805 05/01/25 11:30AM
+

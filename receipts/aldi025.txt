@@ -1,0 +1,32 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+776655 Ground Beef 85/15    14.03 FB
+(G) 2.94lb (T) 0.01lb
+(N) 2.93 lb x 4.79/lb
+741852 Vanilla Ice Cream     2.95 FB
+262747 Bananas LRW           1.61 FB
+(G) 3.04lb (T) 0.01lb
+(N) 3.03 lb x 0.53/lb
+778899 Gala Apples           1.24 FB
+(G) 0.97lb (T) 0.01lb
+(N) 0.96 lb x 1.29/lb
+889900 Avocado               0.89 FB
+789456 Pork Chops           10.17 FB
+(G) 2.38lb (T) 0.01lb
+(N) 2.37 lb x 4.29/lb
+258369 Tortilla Chips        2.15 FB
+
+SUBTOTAL                    33.04
+B:Taxable @1.000%            0.33
+AMOUNT DUE                  33.37
+
+TOTAL                       33.37
+7 ITEMS
+Cash                 $ 33.37
+
+*2541 L388/008/805 07/21/25 08:43AM
+

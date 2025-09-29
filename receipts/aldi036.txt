@@ -1,0 +1,45 @@
+**ALDI**
+Store #101
+2900 Sunrise Valley Place
+Raleigh, NC 27610
+https://help.aldi.us
+
+123789 Frozen Pizza          4.99 FB
+113355 Sourdough Loaf        3.99 FB
+998877 Yogurt Greek Plain    3.89 FB
+369147 Salsa Mild            2.29 FB
+852741 Coffee Pods 12ct      4.19 GC
+852741 Coffee Pods 12ct      4.19 GC
+412888 Milk Whole 1gal       3.45 FB
+741852 Vanilla Ice Cream     2.95 FB
+530807 2 Roll Paper Towel    1.85 GC
+963741 Toilet Paper 12rl     7.49 GC
+654321 Org Spring Mix 5oz    3.29 FB
+147258 Olive Oil EVOO        5.79 FB
+789123 Sweet Potatoes        2.15 FB
+(G) 2.18lb (T) 0.01lb
+(N) 2.17 lb x 0.99/lb
+123987 Plain Bagels 6ct      2.49 FB
+567890 Corn Flakes Cereal    2.99 FB
+
+SUBTOTAL                    55.99
+C:Taxable @6.000%            1.06
+B:Taxable @1.000%            0.38
+AMOUNT DUE                  57.43
+
+TOTAL                       57.43
+15 ITEMS
+Mastercard           $ 57.43
+
+*7506 L388/008/805 03/13/25 03:15PM
+
+Mastercard           57.43
+***************6501 OTHER
+03/13/25 15:15 Ref/Seq # 380266
+Trace # 993527
+Auth # 40928P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

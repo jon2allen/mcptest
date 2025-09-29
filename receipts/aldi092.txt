@@ -1,0 +1,48 @@
+**ALDI**
+Store #045
+10100 Green Level Church Rd
+Cary, NC 27519
+https://help.aldi.us
+
+369147 Salsa Mild            2.29 FB
+456123 Chicken Breast       10.61 FB
+(G) 2.67lb (T) 0.01lb
+(N) 2.66 lb x 3.99/lb
+987654 Cheddar Block 8oz     2.19 FB
+567890 Corn Flakes Cereal    2.99 FB
+112233 Laundry Detergent     8.99 GC
+357159 Canned Tuna 4pk       3.49 FB
+262747 Bananas LRW           0.70 FB
+(G) 1.33lb (T) 0.01lb
+(N) 1.32 lb x 0.53/lb
+987321 Red Onions            1.56 FB
+(G) 1.06lb (T) 0.01lb
+(N) 1.05 lb x 1.49/lb
+332211 Winking Owl Wine      3.45 GC
+113355 Sourdough Loaf        3.99 FB
+789123 Sweet Potatoes        3.86 FB
+(G) 3.91lb (T) 0.01lb
+(N) 3.90 lb x 0.99/lb
+112233 Laundry Detergent     8.99 GC
+
+SUBTOTAL                    53.11
+C:Taxable @6.000%            1.29
+B:Taxable @1.000%            0.32
+AMOUNT DUE                  54.72
+
+TOTAL                       54.72
+12 ITEMS
+Mastercard           $ 54.72
+
+*7958 L388/008/805 02/07/25 10:51AM
+
+Mastercard           54.72
+***************2207 OTHER
+02/07/25 10:51 Ref/Seq # 471091
+Trace # 691058
+Auth # 80058P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

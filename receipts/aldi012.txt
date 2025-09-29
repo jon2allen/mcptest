@@ -1,0 +1,42 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+963741 Toilet Paper 12rl     7.49 GC
+258369 Tortilla Chips        2.15 FB
+530807 2 Roll Paper Towel    1.85 GC
+741852 Vanilla Ice Cream     2.95 FB
+654321 Org Spring Mix 5oz    3.29 FB
+123789 Frozen Pizza          4.99 FB
+113355 Sourdough Loaf        3.99 FB
+356502 Blackberries          2.39 FB
+123987 Plain Bagels 6ct      2.49 FB
+778899 Gala Apples           1.73 FB
+(G) 1.35lb (T) 0.01lb
+(N) 1.34 lb x 1.29/lb
+345678 AP Flour 5lb          2.42 FB
+530807 2 Roll Paper Towel    1.85 GC
+
+SUBTOTAL                    37.59
+C:Taxable @6.000%            0.67
+B:Taxable @1.000%            0.26
+AMOUNT DUE                  38.52
+
+TOTAL                       38.52
+12 ITEMS
+Debit Card           $ 38.52
+
+*3906 L388/008/805 05/27/25 10:19AM
+
+Debit Card           38.52
+***************8803 OTHER
+05/27/25 10:19 Ref/Seq # 771234
+Trace # 504960
+Auth # 75954P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

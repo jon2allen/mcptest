@@ -1,0 +1,34 @@
+**ALDI**
+Store #115
+1201 US-70
+Garner, NC 27529
+https://help.aldi.us
+
+789123 Sweet Potatoes        3.44 FB
+(G) 3.48lb (T) 0.01lb
+(N) 3.47 lb x 0.99/lb
+159753 Salmon Fillet 1lb     9.99 FB
+356502 Blackberries          2.39 FB
+963741 Toilet Paper 12rl     7.49 GC
+
+SUBTOTAL                    23.31
+C:Taxable @6.000%            0.45
+B:Taxable @1.000%            0.16
+AMOUNT DUE                  23.92
+
+TOTAL                       23.92
+4 ITEMS
+AMEX                 $ 23.92
+
+*3534 L388/008/805 06/24/25 09:54AM
+
+AMEX                 23.92
+***************9910 OTHER
+06/24/25 09:54 Ref/Seq # 989577
+Trace # 278947
+Auth # 53424P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

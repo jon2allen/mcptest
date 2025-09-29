@@ -1,0 +1,37 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+963852 Spaghetti 16oz        1.25 FB
+776655 Ground Beef 85/15    12.65 FB
+(G) 2.65lb (T) 0.01lb
+(N) 2.64 lb x 4.79/lb
+530807 2 Roll Paper Towel    1.85 GC
+345678 AP Flour 5lb          2.42 FB
+159753 Salmon Fillet 1lb     9.99 FB
+776655 Ground Beef 85/15     3.69 FB
+(G) 0.78lb (T) 0.01lb
+(N) 0.77 lb x 4.79/lb
+901234 Gran Sugar 4lb        3.76 FB
+987654 Cheddar Block 8oz     2.19 FB
+369147 Salsa Mild            2.29 FB
+852741 Coffee Pods 12ct      4.19 GC
+262747 Bananas LRW           0.29 FB
+(G) 0.55lb (T) 0.01lb
+(N) 0.54 lb x 0.53/lb
+445566 Dish Soap             2.49 GC
+963852 Spaghetti 16oz        1.25 FB
+
+SUBTOTAL                    48.31
+C:Taxable @6.000%            0.51
+B:Taxable @1.000%            0.40
+AMOUNT DUE                  49.22
+
+TOTAL                       49.22
+13 ITEMS
+Cash                 $ 49.22
+
+*8323 L388/008/805 01/02/25 01:40PM
+

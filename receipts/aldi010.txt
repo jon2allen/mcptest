@@ -1,0 +1,38 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+852963 Pasta Sauce           1.89 FB
+147258 Olive Oil EVOO        5.79 FB
+963741 Toilet Paper 12rl     7.49 GC
+159753 Salmon Fillet 1lb     9.99 FB
+987321 Red Onions            2.40 FB
+(G) 1.62lb (T) 0.01lb
+(N) 1.61 lb x 1.49/lb
+654987 Cereal Bars 8ct       2.79 FB
+258369 Tortilla Chips        2.15 FB
+262747 Bananas LRW           1.90 FB
+(G) 3.59lb (T) 0.01lb
+(N) 3.58 lb x 0.53/lb
+147258 Olive Oil EVOO        5.79 FB
+778899 Gala Apples           2.66 FB
+(G) 2.07lb (T) 0.01lb
+(N) 2.06 lb x 1.29/lb
+852963 Pasta Sauce           1.89 FB
+412888 Milk Whole 1gal       3.45 FB
+112233 Laundry Detergent     8.99 GC
+567890 Corn Flakes Cereal    2.99 FB
+
+SUBTOTAL                    60.17
+C:Taxable @6.000%            0.99
+B:Taxable @1.000%            0.44
+AMOUNT DUE                  61.60
+
+TOTAL                       61.60
+14 ITEMS
+Cash                 $ 61.60
+
+*4656 L388/008/805 05/13/25 05:26PM
+

@@ -1,0 +1,36 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+159753 Salmon Fillet 1lb     9.99 FB
+445566 Dish Soap             2.49 GC
+224466 Almond Milk           2.75 FB
+123987 Plain Bagels 6ct      2.49 FB
+345678 AP Flour 5lb          2.42 FB
+852963 Pasta Sauce           1.89 FB
+889900 Avocado               0.89 FB
+852741 Coffee Pods 12ct      4.19 GC
+
+SUBTOTAL                    27.11
+C:Taxable @6.000%            0.40
+B:Taxable @1.000%            0.20
+AMOUNT DUE                  27.71
+
+TOTAL                       27.71
+8 ITEMS
+Mastercard           $ 27.71
+
+*6567 L388/008/805 06/06/25 07:32PM
+
+Mastercard           27.71
+***************1780 OTHER
+06/06/25 19:32 Ref/Seq # 133050
+Trace # 785884
+Auth # 11723P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

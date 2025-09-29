@@ -1,0 +1,54 @@
+**ALDI**
+Store #092
+7815 Fayetteville Rd
+Durham, NC 27713
+https://help.aldi.us
+
+963741 Toilet Paper 12rl     7.49 GC
+963741 Toilet Paper 12rl     7.49 GC
+654321 Org Spring Mix 5oz    3.29 FB
+963741 Toilet Paper 12rl     7.49 GC
+262747 Bananas LRW           1.16 FB
+(G) 2.20lb (T) 0.01lb
+(N) 2.19 lb x 0.53/lb
+778899 Gala Apples           0.92 FB
+(G) 0.72lb (T) 0.01lb
+(N) 0.71 lb x 1.29/lb
+262747 Bananas LRW           1.49 FB
+(G) 2.83lb (T) 0.01lb
+(N) 2.82 lb x 0.53/lb
+789012 Eggs Large Dozen      3.08 FB
+852963 Pasta Sauce           1.89 FB
+778899 Gala Apples           1.63 FB
+(G) 1.27lb (T) 0.01lb
+(N) 1.26 lb x 1.29/lb
+262747 Bananas LRW           0.83 FB
+(G) 1.58lb (T) 0.01lb
+(N) 1.57 lb x 0.53/lb
+332211 Winking Owl Wine      3.45 GC
+262747 Bananas LRW           0.57 FB
+(G) 1.08lb (T) 0.01lb
+(N) 1.07 lb x 0.53/lb
+654987 Cereal Bars 8ct       2.79 FB
+
+SUBTOTAL                    43.57
+C:Taxable @6.000%            1.56
+B:Taxable @1.000%            0.18
+AMOUNT DUE                  45.31
+
+TOTAL                       45.31
+14 ITEMS
+Mastercard           $ 45.31
+
+*0514 L388/008/805 02/06/25 07:40PM
+
+Mastercard           45.31
+***************8443 OTHER
+02/06/25 19:40 Ref/Seq # 830063
+Trace # 280431
+Auth # 35761P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++

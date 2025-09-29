@@ -1,0 +1,39 @@
+**ALDI**
+Store #102
+8101 Brier Creek Pkwy
+Raleigh, NC 27617
+https://help.aldi.us
+
+789123 Sweet Potatoes        2.22 FB
+(G) 2.25lb (T) 0.01lb
+(N) 2.24 lb x 0.99/lb
+456789 Cream Cheese 8oz      1.99 FB
+159753 Salmon Fillet 1lb     9.99 FB
+456123 Chicken Breast       12.49 FB
+(G) 3.14lb (T) 0.01lb
+(N) 3.13 lb x 3.99/lb
+654321 Org Spring Mix 5oz    3.29 FB
+456789 Cream Cheese 8oz      1.99 FB
+567890 Corn Flakes Cereal    2.99 FB
+963852 Spaghetti 16oz        1.25 FB
+113355 Sourdough Loaf        3.99 FB
+262747 Bananas LRW           1.96 FB
+(G) 3.70lb (T) 0.01lb
+(N) 3.69 lb x 0.53/lb
+789456 Pork Chops            2.19 FB
+(G) 0.52lb (T) 0.01lb
+(N) 0.51 lb x 4.29/lb
+901234 Gran Sugar 4lb        3.76 FB
+889900 Avocado               0.89 FB
+412888 Milk Whole 1gal       3.45 FB
+
+SUBTOTAL                    52.45
+B:Taxable @1.000%            0.52
+AMOUNT DUE                  52.97
+
+TOTAL                       52.97
+14 ITEMS
+Cash                 $ 52.97
+
+*5759 L388/008/805 05/26/25 11:49AM
+

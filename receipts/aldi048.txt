@@ -1,0 +1,49 @@
+**ALDI**
+Store #078
+155 Hillwood Avenue
+Falls Church, VA 22046
+https://help.aldi.us
+
+901234 Gran Sugar 4lb        3.76 FB
+776655 Ground Beef 85/15    15.57 FB
+(G) 3.26lb (T) 0.01lb
+(N) 3.25 lb x 4.79/lb
+901234 Gran Sugar 4lb        3.76 FB
+776655 Ground Beef 85/15     5.89 FB
+(G) 1.24lb (T) 0.01lb
+(N) 1.23 lb x 4.79/lb
+789123 Sweet Potatoes        3.66 FB
+(G) 3.71lb (T) 0.01lb
+(N) 3.70 lb x 0.99/lb
+147258 Olive Oil EVOO        5.79 FB
+852963 Pasta Sauce           1.89 FB
+262747 Bananas LRW           2.10 FB
+(G) 3.98lb (T) 0.01lb
+(N) 3.97 lb x 0.53/lb
+258369 Tortilla Chips        2.15 FB
+987321 Red Onions            4.53 FB
+(G) 3.05lb (T) 0.01lb
+(N) 3.04 lb x 1.49/lb
+345678 AP Flour 5lb          2.42 FB
+741852 Vanilla Ice Cream     2.95 FB
+
+SUBTOTAL                    54.47
+B:Taxable @1.000%            0.54
+AMOUNT DUE                  55.01
+
+TOTAL                       55.01
+12 ITEMS
+Visa                 $ 55.01
+
+*1500 L388/008/805 04/25/25 05:55PM
+
+Visa                 55.01
+***************9890 OTHER
+04/25/25 17:55 Ref/Seq # 376129
+Trace # 111537
+Auth # 52123P
+AID A0000000041010
+TVR 0000000001
+IAD 0114A140030200000007000000000000
+TSI A800 ARC 000 EntryMode 07
+++APPROVED++
